@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/diario-app/static/css/main.1e0d730b.css",
+    "main.js": "/diario-app/static/js/main.f151193c.js",
+    "index.html": "/diario-app/index.html",
+    "main.1e0d730b.css.map": "/diario-app/static/css/main.1e0d730b.css.map",
+    "main.f151193c.js.map": "/diario-app/static/js/main.f151193c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e0d730b.css",
+    "static/js/main.f151193c.js"
+  ]
+}
